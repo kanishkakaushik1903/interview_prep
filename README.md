@@ -1,4 +1,4 @@
-# SenseAI 🚀
+# Coachly 🚀
 **AI-Powered Career Coaching Platform**
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black) ![Prisma](https://img.shields.io/badge/Prisma-ORM-blue) ![Clerk](https://img.shields.io/badge/Auth-Clerk-purple) ![Gemini](https://img.shields.io/badge/AI-Gemini_Flash-orange)
